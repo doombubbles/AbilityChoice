@@ -19,8 +19,7 @@ public class ScatterMissile : HeroAbilityChoice
             3,
             "Rosalia's Workshop periodically launches a missile that scatters into many somewhat destructive explosions."
         },
-        { 9, "Scatter Missile releases more mini-missiles when fired." },
-        { 16, "More frequent Kinetic Charge and Scatter Missile." }
+        { 9, "Scatter Missile releases more mini-missiles when fired." }
     };
 
     public override Dictionary<int, string> Descriptions2 => new()
@@ -29,8 +28,7 @@ public class ScatterMissile : HeroAbilityChoice
             3,
             "Rosalia's Workshop periodically launches a missile that scatters into a few highly destructive explosions."
         },
-        { 9, "Scatter Missile releases more mini-missiles when fired." },
-        { 16, "More frequent Kinetic Charge and Scatter Missile." }
+        { 9, "Scatter Missile releases more mini-missiles when fired." }
     };
 
     public override void Apply1(TowerModel model)

@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [4.5.1] - 2026-12-01
+
+- Fixed for BTD6 v58
+- Modified Rosalia's ability choices slightly to account for the vanilla changes
+- Ability Choices for Bloonscrapper will be added in a later update
+
 ## [4.5.0] - 2026-11-02
 
 - Added Ability Choices for the Sniper Paragon
@@ -324,7 +330,8 @@ Desperado ability choices will be added in a subsequent update after I fix other
 - Updated for Mod Helper 3.0
 - Fixed for BTD6 v32.0
 
-[unreleased]: https://github.com/doombubbles/AbilityChoice/compare/4.5.0...HEAD
+[unreleased]: https://github.com/doombubbles/AbilityChoice/compare/4.5.1...HEAD
+[4.5.1]: https://github.com/doombubbles/AbilityChoice/compare/4.5.0...4.5.1
 [4.5.0]: https://github.com/doombubbles/AbilityChoice/compare/4.4.8...4.5.0
 [4.4.8]: https://github.com/doombubbles/AbilityChoice/compare/4.4.6...4.4.8
 [4.4.6]: https://github.com/doombubbles/ability-choice/compare/4.4.5...4.4.6

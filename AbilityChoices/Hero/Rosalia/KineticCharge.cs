@@ -16,8 +16,7 @@ public class KineticCharge : HeroAbilityChoice
         {
             10,
             "Workshop emits Kinetic Charges that attach to Bloons, harnessing energy when the target takes damage. They then release the accumulated energy in a huge detonation."
-        },
-        { 16, "More frequent Kinetic Charge and Scatter Missile." }
+        }
     };
 
     private const int Factor = 5;
@@ -28,7 +27,7 @@ public class KineticCharge : HeroAbilityChoice
 
         var activateAttackModel = abilityModel.GetBehavior<ActivateAttackModel>();
         var abilityAttack = activateAttackModel.attacks[0].Duplicate();
-        abilityAttack.name = "AttackModel_Attack_ScatterMissile";
+        abilityAttack.name = "AttackModel_Attack_KineticCharge";
         abilityAttack.range = model.range;
 
         var abilityWeapon = abilityAttack.weapons[0];

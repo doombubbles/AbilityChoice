@@ -2,8 +2,8 @@
 
 internal static class ModHelperData
 {
-    public const string WorksOnVersion = "57.4";
-    public const string Version = "4.5.0";
+    public const string WorksOnVersion = "58.0";
+    public const string Version = "4.5.1";
     public const string Name = "Ability Choice";
 
     public const string Description =
